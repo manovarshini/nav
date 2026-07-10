@@ -1,0 +1,573 @@
+*{
+    padding:0px;
+    margin:0px;
+    box-sizing:border-box;
+}
+
+/* nav{
+    color:white;
+} */
+
+.video{
+    min-height:700px;
+    width:100%;
+    overflow: hidden;
+    background-image: url("./doller.gif");
+    background-position:center ;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* .brand{
+    flex-direction: column !important;
+} */
+
+.btn{
+    height:40px;
+    width:120px;
+    border-radius:40px;
+    background-color:white;
+    text-align:center;    
+}
+
+.arrow{
+  height:20px;
+  width:20px
+}
+
+.content{
+    height:75%;
+    width:100%;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box{
+    width:30%;
+    display:flex;
+    flex-direction: column;
+    gap:15px;
+    padding:10px
+}
+
+.jewell{
+    height:100px;
+    width:100px
+}
+
+
+.jewell:hover{
+    /* opacity:1 */
+    border-radius:50%;
+    transform: translateY(100deg);
+    transition: 2s;
+    box-shadow: 0px 0px 5px 5px rgb(136, 76, 173);
+}
+
+.box1{
+    height:100%;
+    width:70%;
+    display: flex;
+    font-size: 70px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: right;
+}
+
+/* .box1>div{
+    margin-bottom:500px;
+    margin-left:100px
+} */
+
+.bowling{
+    min-height:550px;
+    overflow:hidden;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+.ball{
+    position:absolute;
+    width:20px;
+    height:20px;
+    border-radius:50%;
+    background:#0415194d;
+
+    /* Starting Point */
+    top:50%;
+    left:50%;
+
+    transform:translate(-50%,-50%) scale(0);
+
+    animation:expand 1.5s ease forwards;
+}
+
+@keyframes expand {
+   0%{
+        transform:translate(-50%,-50%) scale(0);
+    }
+
+    100%{
+        transform:translate(-50%,-50%) scale(1);
+    }
+    
+}
+
+.beauty{
+    height:100%;
+     position:relative;
+    opacity:0;
+    animation:show 1s ease forwards;
+    animation-delay:1.2s;
+}
+
+@keyframes show{
+    to{
+        opacity:1;
+    }
+}
+
+.beauty>h1>span{
+     font-family: "Playwrite NZ", cursive;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  color:rgb(233, 233, 52)
+   
+}
+
+.ring{
+    margin-top:25px;
+    display: flex;
+    gap:55px;
+    width:100%;
+    height:85%;
+}
+
+.ring>div{
+    width:50%
+}
+
+.ring>div>p{
+    margin-top:15px;
+    font-size:20px
+
+}
+.delite{
+    height:500px;
+    width:500px
+}
+
+.royal{
+    min-height:550px;
+    background-image:url("./hand.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border:2px solid white;
+    display:flex;
+    justify-content: right;
+    align-items: end;
+    overflow:hidden
+}
+
+.royal>div{
+    height:95%;
+    width:50%;
+    background-color: aliceblue;
+    padding:15px;
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+    transform-origin: 0% 50%;
+     animation:look linear forwards;
+     animation-timeline:scroll() !important;
+     animation-range: entry 20% cover 100vh;
+    animation-fill-mode: forwards !important;
+     position:relative;
+     /* bottom:0 */
+}
+
+@keyframes look{
+    from{
+      
+    bottom:0px
+    }
+    to{
+     
+      bottom:100px
+    }
+}
+
+.rich{
+    display: flex;
+    gap:50px;
+}
+
+.rich>div:first-child{
+    display: flex;
+    flex-direction: column;
+    gap:10px
+}
+
+.rich>div:first-child>img{
+    height:100px;
+    width:100px
+}
+
+.ring2{
+    height:350px;
+    width:350px;
+    overflow:hidden
+    
+}
+
+.i1:hover{
+    transform: scale(1.3);
+    transition:2s
+}
+
+.collection{
+    min-height:550px;
+    background-image:url("./chainmodel.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* border:2px solid white; */
+    display:flex;
+    justify-content: left;
+    align-items: end;
+    overflow:hidden
+}
+
+
+.collection>div{
+    height:95%;
+    width:50%;
+    background-color: aliceblue;
+    padding:15px;
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+     animation:look linear forwards;
+     animation-timeline:scroll() !important;
+     animation-range: entry 20% cover 100vh;
+    animation-fill-mode: forwards !important;
+     position:relative;
+     bottom:0
+}
+
+.i2:hover{
+    transform: scalex(1.2);
+    transition:2s
+}
+
+.designing{
+    min-height:550px;
+    background-image:url("./stonedoller.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border:2px solid white;
+    display:flex;
+    justify-content: right;
+    align-items: end;
+    overflow:hidden
+}
+
+
+.designing>div{
+    height:95%;
+    width:50%;
+    background-color: aliceblue;
+    padding:15px;
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+     animation:look linear forwards;
+     animation-timeline:scroll() !important;
+     animation-range: entry 20% cover 100vh;
+    animation-fill-mode: forwards !important;
+     position:relative;
+     bottom:0
+}
+
+section{
+    display:flex;
+    flex-direction:column;
+    min-height:350px;
+    gap:50px;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.overall{
+    width:100%;
+    height:80%;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap:40px;
+    flex-wrap: wrap;
+
+}
+
+.overall>div{
+    height:300px;
+    width:300px
+}
+
+.overall>div img{
+   height:170px;
+   width:170px;
+   border-radius: 10px;
+}
+
+.overall>div img:hover{
+   transform: scale(1.3) translateY(10deg);
+   border-radius: 50%;
+   transition: 2s;
+}
+
+
+.type{
+    min-height:450px;
+    display:flex;
+    gap:25px;
+    justify-content: center;
+    align-items: center;
+}
+
+.custom{
+    width:50%;
+    height:100%;
+    /* background-image: url("./wings.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover; */
+}
+
+.custom>img{
+    height:85%;
+    width:100%;
+}
+
+.collect{
+    display:flex;
+    height:70%;
+    gap:20px;
+}
+
+.collect div{
+    height:280px;
+    width:170px;
+    border-radius: 80px 80px 80px 80px;
+    padding:10px;
+    color:white;
+    font-size:18px;
+    text-align:center;
+    background-color:rgba(0, 0, 0, 0.806);
+}
+
+.collect div img{
+    height:150px;
+    width:150px;
+    border-radius:50%;
+
+}
+
+.gallery{
+    min-height:600px;
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
+
+.gallery>div{
+    width:100%;
+    height:80%;
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+    /* justify-content: center;
+    align-items: center; */
+}
+
+.box2{
+    height:30%;
+    width:100%;
+    display:flex;
+    gap:20px;
+    
+}
+
+.box2>img{
+    height:250px;
+    width:30%;
+}
+
+.g1{
+    gap:40px
+}
+
+.g1>img{
+     height:250px;
+    width:45%;
+}
+
+.cart{
+    height: 100%;
+    width: 40%;
+    background-color:rgba(227, 235, 233, 0.863);
+    position: fixed;
+    right: -100%;
+    top: 0;
+    z-index: 1000;
+    transition: all 1s;
+}
+.item,.price,.total{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: sans-serif;
+}
+.item{
+    padding: 10px;
+    margin-bottom: 25px;
+}
+.item i{
+    font-size: 20px;
+}
+.price{
+    padding: 0px 20px;
+    /* background-color: tomato; */
+}
+.price h3{
+    display: flex;
+    gap: 19px;
+}
+.price h3>p{
+    background: black;
+    color: white;
+    padding: 0px 10px;
+}
+.total{
+    padding: 7px 10px;
+    font-size: 20px;
+    border-top: 2px solid black;
+    border-bottom: 2px solid black;
+    /* background-color: blue; */
+}
+.cart img{
+    height: 100px;
+    width: 100px;
+}
+.cartContainer {
+    /* background-color: aqua; */
+    /* background-color: transparent; */
+    height: 83%;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    overflow: auto;
+}
+
+nav p{
+    position: relative;
+}
+nav i{
+    font-size: 25px;
+    color:white
+}
+nav span{
+    background: blue;
+    padding: 2px 7px;
+    font-size: 10px;
+    border-radius: 50%;
+    position: absolute;
+    top: -38%;
+    left: -9px;
+}
+
+aside{
+    min-height:550px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:40px;
+}
+
+aside>div{
+    min-height:450px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+}
+
+aside>div>div h2,aside>div>div p{
+    opacity:0;
+}
+
+aside>div>div>img{
+    height:250px;
+    width:180px
+}
+
+aside>div>div:hover{
+    /* height:400px; */
+    /* width:400px; */
+    padding:10px;
+    background-color: burlywood;
+}
+
+aside>div>div:hover h2,aside>div>div:hover p{
+    opacity:1;
+    transition:1s
+}
+
+footer{
+    min-height:600px;
+    background-image:url("./styling.gif");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.contact{
+    min-height:40%;
+    display:flex;
+    gap:50px
+}
+
+.contact>div{
+    width:50%;
+    margin-top:20px;
+    font-size: 20px;
+}
+
+.branch{
+    min-height:350px;
+    display:flex;
+    gap:20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.branch>div>img{
+    height:200px;
+    width:200px
+}
+
+.branch>div>img:hover{
+    border-radius:10px;
+    box-shadow: 0px 0px 5px 5px grey;
+    /* transform: scale(1.3);*/
+    transition: all; 
+}

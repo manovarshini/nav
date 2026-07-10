@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous"
+    />
+    <script src="https://kit.fontawesome.com/8370a4773f.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet"type="text/css"href="./style.css"/>
+    <title>Jewellery website</title>
+</head>
+<body>
+  <div class="container-fluid video">
+    <nav class="navbar navbar-expand-lg">
+  <div class="container-fluid">
+    <div class="brand flex-column">
+     <img src="./v.png"alt="img v"/>
+    <a class="navbar-brand" href="#">GOAD AURA</a>
+    </div>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse flex-grow-0" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">About Us</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">collections</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">New Arrivals</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">New Collections</a>
+        </li>
+      </ul>
+    </div>
+    <button type="button" class="btn btn-light">
+     <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQqt2UAONPqB40U2YtePmrVofeGvN_s2e1xA&s" class="arrow"/>
+      Contact</button>
+       <p onclick="show()"><span id="cartCount">0</span><i class="fa-solid fa-cart-shopping"></i></p>
+  </div>
+
+</nav>
+<div class="cart" id="amount">
+            <div class="item text-white">
+                <h1>Cart item</h1>
+                <i class="fa-solid fa-circle-xmark" onclick="hide()"></i>
+            </div>
+            <div class="cartContainer">
+               
+
+                <div class="price text-white">
+                    <img src="./antique.jpg">
+                    <h3><p>+</p>1<p>-</p></h3>
+                    <div>
+                    <h3>Antique Chain</h3>
+                    <h4>$280</h4>
+                    </div>
+                </div>
+            </div>
+           
+
+            <div class="total">
+                <h3>Total Price</h3>
+                <h3 id="totalPrice">250</h3>
+            </div>
+        </div>
+<div class="content p-5">
+  <div class="box">
+    <img src="./ring.png" class="jewell"/>
+    <img src="./diomand.jpg" class="jewell"/>
+    <img src="./gold.jpg" class="jewell"/>
+  </div>
+   <div class="box1 text-white">
+    <div>
+    <h1>Jewellery Made For Every Mood</h1>
+    <h2>"Every Jem Tells Your Story"</h2>
+    </div>
+   </div>
+</div>
+</div>
+<div class="bowling">
+<div class="ball"></div>
+<div class="beauty bg-dark text-white p-5">
+  <h1>Beautiful Handgrafted<span> Jewellery</span></h1>
+  <div class="ring p-4">
+    <div>
+      <img src="./chains.jpg" class="delite"/>
+      <p>From delicate every wear to statement bridal collection, our jewelley celebraes every moment that makes you shine.  With quality graftmanship.</p>
+      <h1>DIAMOND</h1>
+    </div>
+    <div>
+      
+      
+      <h1>MODLE RINGS</h1>
+      <p>From delicate every wear to statement bridal collection, our jewelley celebraes every moment that makes you shine.  With quality graftmanship.</p>
+      
+       <img src="./dring.jpg" class="delite"/>
+    </div>
+  </div>
+</div>
+</div>
+<div class="royal p-5">
+  <div>
+    <div>
+      <h1>Royal, Rich Look. </h1>
+      <p>Each piece is our collection is crafted with passion,pricision, and timeless beauty, blending traditional artistry with modern elegance. </p>
+    </div>
+    <div  class="rich">
+      <div>
+        <img src="./ring2.jpg"/>
+        <img src="./ring2.jpg"/>
+        <img src="./ring2.jpg"/>
+      </div>
+      <div class="ring2">
+        <img src="./ring2.jpg" class="ring2 i1"/>
+      </div>
+    </div>
+  </div>
+</div>
+<div>
+     
+</div>
+<div class="collection p-5">
+  <div>
+    <div>
+      <h1>Royal, Rich Look. </h1>
+      <p>Each piece is our collection is crafted with passion,pricision, and timeless beauty, blending traditional artistry with modern elegance. </p>
+    </div>
+    <div  class="rich">
+      <div>
+        <img src="./menchain.jpg"/>
+        <img src="./ring2.jpg"/>
+        <img src="./ring2.jpg"/>
+      </div>
+      <div class="ring2">
+        <img src="./menchain.jpg" class="ring2 i2"/>
+      </div>
+    </div>
+  </div>
+</div>
+<div>
+     
+</div>
+<div class="designing p-5">
+  <div>
+    <div>
+      <h1>Royal, Rich Look. </h1>
+      <p>Each piece is our collection is crafted with passion,pricision, and timeless beauty, blending traditional artistry with modern elegance. </p>
+    </div>
+    <div  class="rich">
+      <div>
+        <img src="./menchain.jpg"/>
+        <img src="./ring2.jpg"/>
+        <img src="./ring2.jpg"/>
+      </div>
+      <div class="ring2">
+        <img src="./designingchain.jpg" class="ring2 i1"/>
+      </div>
+    </div>
+  </div>
+</div>
+<div>
+     
+</div>
+<section class="bg-dark p-5 text-white text-center">
+  
+  
+    <h1>OUR COLLECTION</h1>
+    <p>Each piece is our collection is crafted with passion,pricision, and timeless beauty, blending traditional artistry with modern elegance. </p>
+    
+  <div class="overall">
+  
+</div> 
+</section>
+<div class="type bg-white p-4">
+  <div class="custom">
+    <img src="./wings.jpg"alt="chain"/>
+  </div>
+  <div class="custom">
+    <h1>Choose The Type</h1>
+    <p>Each piece is our collection is crafted with passion,pricision, and timeless beauty, blending traditional artistry with modern elegance. </p>
+    <div class="collect">
+      <div>
+        <img src="./wings.jpg"alt="chain"/>
+        <p>Ring</p>
+        <i class="fa-solid fa-circle-arrow-right"></i>
+      </div>
+      <div>
+        <img src="./earring.jpg"alt="chain"/>
+        <p>Bracelet</p>
+        <i class="fa-solid fa-circle-arrow-right"></i>
+      </div>
+      <div>
+        <img src="./stonedoller.jpg"alt="chain"/>
+        <p>Bangles</p>
+        <i class="fa-solid fa-circle-arrow-right"></i>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="gallery text-center p-3">
+   <h1>Gallery</h1>
+   <div>
+   <div class="box2">
+    <img src="./earring.jpg"alt="earring"/>
+    <img src="./rosegold.jpg"alt="chain"/>
+    <img src="./ring3.jpg"alt="earring"/>
+   </div>
+   <div  class="box2 g1">
+    <img src="./wings.jpg"alt="earring"/>
+    <img src="./menchain.jpg"alt="chain"/>
+   </div>
+   <div  class="box2">
+     <img src="./diomandring.jpg"alt="earring"/>
+    <img src="./chainmodel.jpg"alt="chain"/>
+    <img src="./antique.jpg"alt="earring"/>
+   </div>
+   </div>
+</div>
+<aside class="bg-white text-dark p-5">
+  <h1>Testimonial</h1>
+  <div>
+    <div>
+      <h2>James</h2>
+      <img src="./boy1.png"/>
+      <p>With quality graftmanship, genuine materials, and designs that speak from the heart, we aim to make luxury accessible and unforgettable.</p>
+    </div>
+     <div>
+       <h2>Rosey</h2>
+      <img src="./girl.jpg"/>
+      <p>With quality graftmanship, genuine materials, and designs that speak from the heart, we aim to make luxury accessible and unforgettable.</p>
+     </div>
+      <div>
+         <h2>Marry John</h2>
+      <img src="./boy2.jpg"/>
+      <p>With quality graftmanship, genuine materials, and designs that speak from the heart, we aim to make luxury accessible and unforgettable.</p>
+      </div>
+       <div>
+         <h2>Sarah</h2>
+      <img src="./girl2.jpg"/>
+      <p>With quality graftmanship, genuine materials, and designs that speak from the heart, we aim to make luxury accessible and unforgettable.</p>
+       </div>
+        <div>
+           <h2>Stanly</h2>
+      <img src="./boy3.jpg"/>
+      <p>With quality graftmanship, genuine materials, and designs that speak from the heart, we aim to make luxury accessible and unforgettable.</p>
+        </div>
+  </div>
+
+</aside>
+<footer>
+  <div class="p-5 text-white">
+    <h1>CONTACT</h1>
+    <div class="contact">
+      <div><p>We'd love to hear from you!  Whether you have a question about our collections, need help with a custom order or simple want to share your sparkle story - we're here for you.</p></div>
+      <div>
+       <p>Working Hours: Mon-Sat</p>
+       <p>10.00AM - 8:00 PM</p>
+       <p>Gmail: Vjewellery@gmail.com</p>
+      </div>
+    </div>
+    
+  </div>
+  <div class="text-center p-5 text-white">
+    <h1>Branches</h1>
+    <div class="branch">
+      <div>
+        <img src="./chennai.jpg"/>
+        <h2>Chennai</h2>
+      </div>
+      <div>
+        <img src="./theni.png"/>
+        <h2>Theni</h2>
+      </div>
+      <div>
+        <img src="./madurai.jpg"/>
+        <h2>Madurai</h2>
+      </div>
+      <div>
+        <img src="./coim.jpg"/>
+        <h2>Coimbatore</h2>
+      </div>
+      <div>
+        <img src="./thorai.png"/>
+        <h2>Thoraibakkam</h2>
+      </div>
+    </div>
+  </div>
+</footer>
+     <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+      crossorigin="anonymous"
+    ></script>
+    <script src="./index.js"></script>
+</body>
+</html>
